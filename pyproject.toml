@@ -1,0 +1,23 @@
+[project]
+name = "dirsearch"
+version = "0.1.0"
+description = "Search a bilingual (English, Traditional and Simplified Chinese) business directory and route customer requests to available, reputable businesses."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+opencc = ["opencc-python-reimplemented>=0.1.7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
